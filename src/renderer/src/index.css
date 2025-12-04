@@ -1,0 +1,148 @@
+@import 'tailwindcss';
+
+:root {
+  --font-size: 14px;
+  --background: 0 0% 100%;
+  --foreground: 38 2% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 38 2% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 38 2% 14%;
+  --primary: 228 100% 6%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 258 6% 95%;
+  --secondary-foreground: 228 100% 6%;
+  --muted: 228 4% 93%;
+  --muted-foreground: 228 4% 45%;
+  --accent: 228 4% 94%;
+  --accent-foreground: 228 100% 6%;
+  --destructive: 348 83% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 0% / 0.1;
+  --input: transparent;
+  --input-background: 228 6% 95%;
+  --switch-background: 228 8% 80%;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: 0 0% 71%;
+  --chart-1: 28 87% 67%;
+  --chart-2: 173 58% 39%;
+  --chart-3: 197 37% 24%;
+  --chart-4: 43 74% 66%;
+  --chart-5: 27 87% 67%;
+  --radius: 0.625rem;
+  --sidebar: 0 0% 98%;
+  --sidebar-foreground: 38 2% 14%;
+  --sidebar-primary: 228 100% 6%;
+  --sidebar-primary-foreground: 0 0% 98%;
+  --sidebar-accent: 0 0% 97%;
+  --sidebar-accent-foreground: 0 0% 20%;
+  --sidebar-border: 0 0% 92%;
+  --sidebar-ring: 0 0% 71%;
+
+  /* Text size variables */
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+}
+
+.dark {
+  --background: 38 2% 14%;
+  --foreground: 0 0% 98%;
+  --card: 38 2% 14%;
+  --card-foreground: 0 0% 98%;
+  --popover: 38 2% 14%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 0 0% 20%;
+  --secondary: 0 0% 27%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 0 0% 27%;
+  --muted-foreground: 0 0% 71%;
+  --accent: 0 0% 27%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 0 86% 97%;
+  --border: 0 0% 27%;
+  --input: 0 0% 27%;
+  --ring: 0 0% 44%;
+  --chart-1: 220 70% 50%;
+  --chart-2: 160 60% 45%;
+  --chart-3: 30 80% 55%;
+  --chart-4: 280 65% 60%;
+  --chart-5: 340 75% 55%;
+  --sidebar: 0 0% 20%;
+  --sidebar-foreground: 0 0% 98%;
+  --sidebar-primary: 224 71% 4%;
+  --sidebar-primary-foreground: 0 0% 98%;
+  --sidebar-accent: 0 0% 27%;
+  --sidebar-accent-foreground: 0 0% 98%;
+  --sidebar-border: 0 0% 27%;
+  --sidebar-ring: 0 0% 44%;
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer base {
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  p {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
